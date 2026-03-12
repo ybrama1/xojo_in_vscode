@@ -1,0 +1,17 @@
+Type=Console
+RBProjectVersion=2025.021
+MinIDEVersion=20070100
+OrigIDEVersion=20250202
+Class=App;App.xojo_code;&h000000006D2337FF;&h0000000000000000;false
+BuildSteps=Build Automation;Build Automation.xojo_code;&h0000000029F2F7FF;&h0000000000000000;false
+Module=TaskCommands;TaskCommands.xojo_code;&h0000000026E51FFF;&h0000000000000000;false
+BuildFlags=&h4100
+WindowsName=ConsoleTasks.exe
+MacCarbonMachName=ConsoleTasks
+LinuxX86Name=ConsoleTasks
+AppIcon=console-tasks.xojo_resources;&h0
+OSXBundleID=com.xolabs.consoletasks
+UseBuildsFolder=True
+LinuxBuildArchitecture=1
+MacBuildArchitecture=1
+WindowsBuildArchitecture=1

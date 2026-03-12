@@ -1,0 +1,29 @@
+/**{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run in Xojo",
+            "type": "shell",
+			"command": "export XOJO_IMPORT_PATH='/Users/yeshurun/xojo_projects/try/project'; \"/Applications/Xojo 2025 Release 3.1/Xojo.app/Contents/MacOS/Xojo\" \"/Users/yeshurun/xojo_projects/try/project/console-tasks.xojo_project\" --runscript \"/Users/yeshurun/xojo_projects/try/Automation.xojo_script\"",  
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}*/
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run in Xojo",
+            "type": "shell",
+            "command": "osascript '${workspaceFolder}/run_xojo.scpt'",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
